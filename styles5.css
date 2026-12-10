@@ -645,3 +645,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* 7 Karten: Büroservice über die ganze Breite */
 .cards .card-dark { grid-column: 1 / -1; }
 .cta-card .star, .card-dark .star, .site-footer .star { color: inherit; }
+
+/* Datenschutz-Platzhalter */
+.ds-text { margin: 1em 0 0; color: var(--ink-soft); }
+.nameplate .star { color: inherit; }
