@@ -647,5 +647,5 @@ ul { margin: 0; padding: 0; list-style: none; }
 .cta-card .star, .card-dark .star, .site-footer .star { color: inherit; }
 
 /* Datenschutz-Platzhalter */
-.ds-text { margin: 1em 0 0; color: var(--ink-soft); }
+.ds-text { margin: 0; padding: clamp(20px, 2.4vw, 56px) clamp(24px, 3.4vw, 80px) clamp(28px, 3vw, 64px); color: var(--ink-soft); }
 .nameplate .star { color: inherit; }
